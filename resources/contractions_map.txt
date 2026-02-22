@@ -1,0 +1,25 @@
+# Format: contraction<TAB>expanded tokens (space-separated)
+i'm	i am
+you're	you are
+we're	we are
+they're	they are
+don't	do not
+can't	can not
+won't	will not
+it's	it is
+that's	that is
+isn't	is not
+aren't	are not
+wasn't	was not
+weren't	were not
+i've	i have
+we've	we have
+they've	they have
+i'll	i will
+you'll	you will
+we'll	we will
+they'll	they will
+i'd	i would
+you'd	you would
+we'd	we would
+they'd	they would

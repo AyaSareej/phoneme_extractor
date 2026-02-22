@@ -1,0 +1,3 @@
+wifi	W AY F AY
+numpy	N UW M P AY
+pytorch	P AY T AO R CH

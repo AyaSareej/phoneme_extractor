@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Outputs (generated)
+out/
+corpus_text/
+lexicon/
+*.wav
+*.aac
+*.m4a
+
+# Big resources (optional)
+# resources/librispeech-lexicon.txt
