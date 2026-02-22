@@ -128,16 +128,3 @@ Token normalization is deterministic (lowercase, apostrophes, dash normalization
   - `resources/join_compounds.txt` (token normalization)
   - `resources/overrides_lexicon.txt` (stable pronunciation)
 
----
-
-## Roadmap
-
-- Add audio corpus folder + AAC→WAV conversion helpers
-- Forced alignment integration (e.g., MFA)
-- Pronunciation scoring / error detection on aligned segments
-
----
-
-## License
-
-If you plan to open-source fully, add a `LICENSE` file (e.g., MIT).
